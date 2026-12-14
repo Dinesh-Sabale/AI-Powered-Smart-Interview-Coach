@@ -1,0 +1,28 @@
+# Maven build artifacts
+target/
+*.class
+
+# Node / React
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Environment Variables
+.env
+.env.local
+.env.production
+.env.development
+
+# Logs
+*.log
+logs
+
+# OS Files
+.DS_Store
+Thumbs.db
